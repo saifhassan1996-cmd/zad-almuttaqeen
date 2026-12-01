@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "زاد المتقين",
+    "slug": "zad-almuttaqeen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F7F9F6"
+    },
+    "android": {
+      "package": "com.zadalmuttaqeen.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.zadalmuttaqeen.app"
+    }
+  }
+}
